@@ -1,10 +1,18 @@
 # Awesome Happy Wan 视频提示词库
 
-[English](README.md) · [全部 170 个场景](prompts/README.md) · [首尾帧练习](prompts/frames.md) · [长镜头、续写与对白](prompts/long.md) · [MIT 许可](LICENSE)
+[English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português do Brasil](README.pt-BR.md) · [Italiano](README.it.md) · [العربية](README.ar.md) · [Русский](README.ru.md) · [Bahasa Indonesia](README.id.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [हिन्दी](README.hi.md) · [Türkçe](README.tr.md)
+
+[English](README.md) · [全部 178 个场景](prompts/README.md) · [首尾帧练习](prompts/frames.md) · [长镜头、续写与对白](prompts/long.md) · [MIT 许可](LICENSE)
 
 ![电影、商品、纪实和幻想场景示意](assets/cover.webp)
 
-这里收录了 160 条改编提示词、新增的 6 组双语动画练习和 4 条叙事练习。目录保留各条目的原始写作语言，同一场景的中英文只计一次。主题涵盖商品广告、短剧、自然观察、建筑、工业、科普和镜头连续性。库内提示词尚未逐条用 HappyWan 实测。
+这里收录了 160 条改编提示词、新增的 6 组双语动画练习、4 条叙事练习和 8 条视频实操练习。目录保留各条目的原始写作语言，同一场景的中英文只计一次。主题涵盖商品广告、短剧、自然观察、建筑、工业、科普和镜头连续性。库内提示词尚未逐条用 HappyWan 实测。
+
+## 从 X 和 YouTube 学拍视频
+
+[6 条视频来源与教程章节](guides/videos.md) · [8 条中英双语练习](prompts/studies.md) · [17 种语言的倒水提示词](locales/pour.md)
+
+从[倒水](prompts/studies.md#pour)检查物理连续性，跟着[循环镜头](prompts/studies.md#loop)练接缝，再用[45 秒台灯广告](prompts/studies.md#ad)练分镜。新增练习根据公开主题独立编写，尚未实测。
 
 ## 用一组首尾帧开始
 
@@ -39,7 +47,20 @@
 
 [Flaq.ai](https://flaq.ai/) 为创作者和开发者提供生成式媒体模型与托管 API，可通过 [Happy Wan 中文模型页](https://flaq.ai/zh/models/alibaba/happy-wan/)了解模型、示例和接入信息。核对时英文页面仍显示即将上线。批量调用前，请确认平台开放状态、请求字段与当前价格。
 
-[Flaq.ai 推广计划](https://flaq.ai/affiliate-program/)面向开发者、创作者、教师和评测作者。注册并完成推广资料和协议后，可生成个人推荐链接。页面列出的首笔有效订单佣金为 20%，注册后 60 天归因期内的后续有效订单为 10%。退款、归因及结算以最新协议为准。这里提供的是官方计划页面。
+创作者可以用同一张已授权的商品图，比较不同模型对构图、动作和材质的还原。开发者可从 [Flaq.ai API 文档](https://flaq.ai/docs/)查看认证方式、请求示例和模型参数。先跑一个短镜头，记录输入、设置和失败次数，再估算整条片子的成本。
+
+[接入检查清单、佣金计算与推广示例](guides/flaq.md)
+
+## Flaq.ai 联盟营销计划
+
+[Flaq.ai 官方联盟计划](https://flaq.ai/affiliate-program/)适合制作教程、模型评测、课程或工具集成的创作者和开发者。用普通账号登录，填写联盟资料并确认协议，即可创建个人推荐链接。在教程或评测中分享时，建议在链接旁说明佣金关系。
+
+| 被推荐用户注册后 60 天归因期内的订单 | 公布的佣金比例 |
+|---|---:|
+| 首笔有效付费订单 | 20% |
+| 后续有效付费订单 | 10% |
+
+退款、拒付、风控取消、归因记录和违规审核都会影响结算。具体以现行协议为准。本项目链接直达官方介绍页，不含个人推荐码。
 
 ## 素材与投稿
 

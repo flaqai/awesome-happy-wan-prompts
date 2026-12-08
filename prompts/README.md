@@ -1,6 +1,21 @@
-# Happy Wan · 170 prompts / 提示词目录
+# Happy Wan · 178 prompts / 提示词目录
 
 [Home](../README.md) · [中文说明](../README.zh-CN.md) · [6 frame pairs and clips / 首尾帧与视频](frames.md) · [4 longer sequences / 长叙事](long.md)
+
+[17 languages](../locales/README.md) · [X + YouTube](../guides/videos.md)
+
+## Video studies / 视频练习 — 8
+
+- [Sparkling water / 气泡水](studies.md#pour)
+- [Through the spray / 穿过浪花](studies.md#storm)
+- [Two materials / 两种材质](studies.md#sound)
+- [Greenhouse flight / 温室穿行](studies.md#path)
+- [Turntable loop / 转盘循环](studies.md#loop)
+- [Foldaway lamp / 折叠台灯](studies.md#ad)
+- [Museum greeting / 博物馆问候](studies.md#voice)
+- [One bag, two spaces / 同一只包的两个空间](studies.md#refs)
+
+## Adapted catalog / 改编目录
 
 The 160 adapted briefs below retain their original writing languages. T2V = text, I2V = image, R2V = references. Edit may require an editor. Treat framing, audio and timing as direction. Crop or split shots when needed. Verify technical demonstrations with a qualified reviewer.
 

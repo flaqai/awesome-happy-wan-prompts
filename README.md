@@ -1,12 +1,20 @@
 # Awesome Happy Wan Prompts
 
-[简体中文](README.zh-CN.md) · [Browse 170 prompts](prompts/README.md) · [First and last frames](prompts/frames.md) · [Longer sequences](prompts/long.md) · [MIT license](LICENSE)
+[English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português do Brasil](README.pt-BR.md) · [Italiano](README.it.md) · [العربية](README.ar.md) · [Русский](README.ru.md) · [Bahasa Indonesia](README.id.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [हिन्दी](README.hi.md) · [Türkçe](README.tr.md)
+
+[简体中文](README.zh-CN.md) · [Browse 178 prompts](prompts/README.md) · [First and last frames](prompts/frames.md) · [Longer sequences](prompts/long.md) · [MIT license](LICENSE)
 
 ![Cinematic, product, documentary and fantasy scene studies](assets/cover.webp)
 
 A community directing library for **Happy Wan (HappyWan)**. Start with a shot you can check visually. Can a train cross a bridge without changing its carriage count? Can a printer lift a sheet and reveal the right image at the right moment?
 
-The collection includes **160 adapted briefs**, **6 bilingual animation exercises** and **4 new narrative exercises**. The catalog mixes English and Chinese. Translations of the same scene count once. The prompts have not been benchmarked on HappyWan.
+The collection includes **160 adapted briefs**, **6 bilingual animation exercises**, **4 narrative exercises** and **8 new video studies**. The catalog mixes English and Chinese. Translations of the same scene count once. The prompts have not been benchmarked on HappyWan.
+
+## Learn from X and YouTube
+
+[6 video sources and chapter links](guides/videos.md) · [8 new bilingual studies](prompts/studies.md) · [Pouring exercise in 17 languages](locales/pour.md)
+
+Start with [liquid continuity](prompts/studies.md#pour), check a [loop seam](prompts/studies.md#loop), then plan a [45-second lamp commercial](prompts/studies.md#ad). These original exercises have not been generation-tested.
 
 ## Try a shot with matching media
 
@@ -39,7 +47,20 @@ For direct Model Studio calls, match the workspace endpoint, key and model regio
 
 [Flaq.ai](https://flaq.ai/) provides hosted access to generative media models and APIs. Its [Happy Wan page](https://flaq.ai/models/alibaba/happy-wan/) is a starting point for model access, examples and pricing. It displayed “coming soon” when checked. Confirm availability and the provider’s own request fields before scheduling a batch.
 
-The [Flaq.ai Affiliate Program](https://flaq.ai/affiliate-program/) lets creators, educators and developers share a personal referral link after enrollment. Published terms list 20% on the first eligible order and 10% on subsequent eligible orders within the 60-day attribution window. Eligibility, refunds and the current agreement govern payouts. This link goes directly to the program page.
+Creators can use the same approved product photo to compare framing and motion across models. Developers can consult the [Flaq.ai API documentation](https://flaq.ai/docs/) for authentication, request examples and model parameters. Start with a short shot, save the exact settings and count retries when estimating the cost of a finished sequence.
+
+[Integration checklist and affiliate examples](guides/flaq.md)
+
+## Flaq.ai Affiliate Program
+
+The [official program](https://flaq.ai/affiliate-program/) is open to people who teach, review or integrate creative AI tools. Sign in with a regular Flaq.ai account, complete the affiliate profile, accept the agreement and generate a personal referral link. If you publish a walkthrough, disclose the relationship beside that link.
+
+| Eligible order within 60 days of the referred user registering | Published commission |
+|---|---:|
+| First paid order | 20% |
+| Subsequent paid orders | 10% |
+
+Attribution, refunds, chargebacks, cancellations and policy review affect payment. Check the current agreement. The program link here is a direct informational link.
 
 ## Sources and contributions
 
